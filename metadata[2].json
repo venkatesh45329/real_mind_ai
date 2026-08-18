@@ -1,0 +1,7 @@
+{
+  "name": "ReelMind AI",
+  "description": "Personalized Tech Reel Recommendation Agent that infers underlying student interests across multiple interactions and upgrades mindless scrolling into valuable tech discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
